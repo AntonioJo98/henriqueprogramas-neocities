@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Analytics — Henrique Programas</title>
+  <link rel="stylesheet" href="/analytics/style.css">
+</head>
+<body>
+  <main class="analytics-page">
+    <p><a href="/">← Voltar ao portefólio</a></p>
+    <h1>Visitas ao portefólio</h1>
+    <p class="analytics-intro">Um resumo público e agregado do uso deste site. Não é uma lista de visitantes.</p>
+    <p id="status" class="analytics-status" role="status">A carregar…</p>
+    <section id="totals" class="metrics" aria-label="Resumo"></section>
+    <div class="analytics-grid">
+      <section class="analytics-card"><h2>Páginas mais vistas</h2><ul id="pages"></ul></section>
+      <section class="analytics-card"><h2>Ações mais usadas</h2><ul id="actions"></ul></section>
+      <section class="analytics-card"><h2>Origem das visitas</h2><ul id="referrers"></ul></section>
+      <section class="analytics-card"><h2>Visitas por dia</h2><ul id="daily"></ul></section>
+    </div>
+    <p class="privacy-note"><strong>Privacidade:</strong> este painel publica apenas estatísticas agregadas. O sistema retém eventos técnicos mínimos para calcular os totais, mas não guarda endereços IP, cookies, agentes de utilizador, URLs completas de referência ou identificadores de sessão permanentes. O tráfego do proprietário, Hermes e testers não aparece neste painel.</p>
+  </main>
+  <script type="module" src="/analytics.mjs"></script>
+  <script type="module" src="/analytics/dashboard.mjs"></script>
+</body>
+</html>

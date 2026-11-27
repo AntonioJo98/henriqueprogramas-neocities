@@ -1,0 +1,12 @@
+{
+  "name": "henriquemaulaz-analytics",
+  "main": "src/index.mjs",
+  "compatibility_date": "2026-10-08",
+  "d1_databases": [
+    {
+      "binding": "ANALYTICS_DB",
+      "database_name": "henriquemaulaz-analytics",
+      "database_id": "e8d1f259-30ec-4134-bd16-7ab8e2ca1197"
+    }
+  ]
+}
